@@ -180,6 +180,40 @@ export const PEOPLE: Person[] = [
       identity: 36,// 64% 情緒易波動 → 100-64=36
     },
   },
+  {
+    id: 'owen',
+    name: 'Owen',
+    mbtiType: 'ENTP-A',
+    mbtiRole: 'Debater',
+    mbtiRoleChinese: '辯論家',
+    color: '#5A7ACC',
+    colorLight: '#EDF1FB',
+    vibe: '點子永遠比時間多，最愛在對話中引爆思維衝突',
+    dimensions: {
+      energy: 63,  // 63% 外向
+      mind: 68,    // 68% 天馬行空
+      nature: 25,  // 75% 理性思考 → 100-75=25
+      tactics: 53, // 53% 隨機應變
+      identity: 95,// 95% 自信果斷
+    },
+  },
+  {
+    id: 'sukai',
+    name: 'Sukai',
+    mbtiType: 'INTJ-T',
+    mbtiRole: 'Architect',
+    mbtiRoleChinese: '建築師',
+    color: '#4A6B8A',
+    colorLight: '#EAF0F5',
+    vibe: '安靜的戰略家，腦中始終有個比所有人都跑得更遠的計畫',
+    dimensions: {
+      energy: 38,  // 62% 內向 → 100-62=38
+      mind: 83,    // 83% 天馬行空
+      nature: 32,  // 68% 理性思考 → 100-68=32
+      tactics: 37, // 63% 運籌帷幄 → 100-63=37
+      identity: 30,// 70% 情緒易波動 → 100-70=30
+    },
+  },
 ];
 
 export const GROUPS: Group[] = [
@@ -193,6 +227,6 @@ export const GROUPS: Group[] = [
     id: 'friends',
     name: "Fairies' Friends",
     emoji: '💅',
-    memberIds: ['jenwei', 'david', 'charles', 'kouwei'],
+    memberIds: ['jenwei', 'david', 'charles', 'kouwei', 'owen', 'sukai'],
   },
 ];
